@@ -4,7 +4,7 @@ A página inicial é uma mesa com o baralho do Manilha. Ao apertar **Dar as cart
 
 ## Páginas
 
-- `index.html`: a mesa com as cartas
+- `index.html`: a página principal
 - `manilha.html`: o Manilha, roguelike de truco
 - `cofreseguro.html`: o CofreSeguro, gerenciador de senhas em Python
 - `contato.html`: sobre mim e contato
